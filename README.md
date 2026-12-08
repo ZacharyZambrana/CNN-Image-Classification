@@ -11,3 +11,11 @@ Model:                      Val Accuracy (%)  Test Accuracy (%)    Key Features
 - Add Data Augmentation     87.850559%        Not tested           BN + Dropout + Augmentation       
 - Final (Full Train Set)    N/A               86.89%               Best model on full dataset
 
+## Final Results
+
+| Model | Val Accuracy | Test Accuracy | Key Features |
+| :--- | :---: | :---: | :--- |
+| Baseline | 70.86% | — | Simple CNN |
+| Add BatchNorm + Dropout | 83.76% | — | BN + Dropout |
+| Add Data Augmentation | 87.85% | — | BN + Dropout + Augmentation |
+| **Final (Full Train Set)** | **—** | **86.89%** | **Best model on full dataset** |
