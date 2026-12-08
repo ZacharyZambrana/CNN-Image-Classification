@@ -10,4 +10,4 @@ Baseline                70.859998%        Not tested           Simple CNN
 + BatchNorm + Dropout   83.759999%        Not tested           BN + Dropout       
 + Data Augmentation     87.850559%        Not tested           BN + Dropout + Augmentation       
 Final (Full Train Set)  N/A               86.89%               Best model on full dataset
-===========================================================================================
+
