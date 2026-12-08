@@ -4,7 +4,7 @@ Using CIFAR-10 and CNN to create and fine-tune image classifier model. Started w
 
 
 Final Results:
-==========================================================================================
+
 Model:                  Val Accuracy (%)  Test Accuracy (%)    Key Features
 Baseline                70.859998%        Not tested           Simple CNN     
 + BatchNorm + Dropout   83.759999%        Not tested           BN + Dropout       
